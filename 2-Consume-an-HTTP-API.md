@@ -91,19 +91,6 @@ public class RecipeApiClient : DefaultJsonHttpApiClient, IRecipeApiClient
 
 }
 ```
-# Add your appsettings.json file
-
-```
-{
-  "ApiOptions": {
-    "Http": {
-      "RecipeApi": {
-        "BaseUri": "http://tastyrecipes.com"
-      }
-    }
-  }
-}
-```
 
 # Add a startup helper
 
@@ -133,6 +120,20 @@ services
 # Test it
 
 Now create some unit/integration tests to check your client is functioning correctly! See the [tests](https://github.com/timcodesdotnet/api-abstractions/tree/master/test) for examples of how you might test with xUnit.
+
+# Add your appsettings.json file
+To the app where you want to call your new ApiClient methods, you'll need some configuration:
+```
+{
+  "ApiOptions": {
+    "Http": {
+      "RecipeApi": {
+        "BaseUri": "http://tastyrecipes.com"
+      }
+    }
+  }
+}
+```
 
 # Congratulations
 
