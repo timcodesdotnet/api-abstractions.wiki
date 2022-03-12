@@ -91,6 +91,19 @@ public class RecipeApiClient : DefaultJsonHttpApiClient, IRecipeApiClient
 
 }
 ```
+# Add your appsettings.json file
+
+```
+{
+  "ApiOptions": {
+    "Http": {
+      "RecipeApi": {
+        "BaseUri": "http://tastyrecipes.com"
+      }
+    }
+  }
+}
+```
 
 # Add a startup helper
 
